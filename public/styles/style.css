@@ -1,0 +1,23 @@
+body{
+    font-family: "Rubik 80s Fade", system-ui;
+    min-height: 100vh;
+    background-color: #898AC4;
+    color: #FFF2E0;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+p{
+    font-size: 1.5rem;
+}
+h1{
+    font-size: 3rem;
+}
+#cityInput{
+    border-radius: 4em;
+    border: none;
+    width: 35rem;
+    height: 3rem;
+    font-size: 1.5rem;
+}
