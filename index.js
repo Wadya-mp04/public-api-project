@@ -1,10 +1,12 @@
 import express from "express"
 import axios from "axios"
 import bodyParser from "body-parser"
+import dotenv from 'dotenv';
+dotenv.config();
 
 const app = express();
 const port = 3000;
-const Key = "fd59878981866cce2e93fcf70fd70daa";
+const Key = process.env.API_KEY;
 const geoURL = `http://api.openweathermap.org/geo/1.0/direct?q=`;
 const weatherURL = `http://api.openweathermap.org/data/2.5/forecast?lat=`;
 
@@ -17,6 +19,7 @@ app.listen(port, ()=>{
 });
 
 app.get("/",(req,res)=>{
+  console.log("API_KEY:", process.env.API_KEY);
     res.render(`index.ejs`);
 });
 app.post("/", async (req, res) => {
